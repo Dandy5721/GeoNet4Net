@@ -267,7 +267,7 @@ if __name__ == '__main__':
 
             if val_acc > best_acc:
                 print('best')
-                best_acc = test_acc
+                best_acc = val_acc
                 if save_test_result:
                     for i in range(len(labels)):
                         np.savetxt(
